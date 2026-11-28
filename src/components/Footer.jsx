@@ -26,6 +26,8 @@ export default function Footer() {
           <p className="footer-copy">
             &copy; 2024–{currentYear} Oro Rosso di Noferi — Noferi, Montevarchi (AR)
             <br />
+            P.IVA 02546200516
+            <br />
             {t('footer.rights')}
           </p>
         </div>
