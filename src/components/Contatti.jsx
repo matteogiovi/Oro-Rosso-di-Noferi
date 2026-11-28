@@ -33,8 +33,8 @@ export default function Contatti() {
       title: t('contatti.contattaci'),
       content: (
         <div className="contact-details">
-          <a href="tel:+393348716987" className="contact-link" id="contact-phone">
-            334 871 6987
+          <a href="tel:+393522458165" className="contact-link" id="contact-phone">
+            352 245 8165
           </a>
           <a href="mailto:info@ororossodinoferi.it" className="contact-link" id="contact-email">
             info@ororossodinoferi.it
